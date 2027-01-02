@@ -136,12 +136,12 @@ Autonomous application security assessment and remediation platform covering sou
   <summary><b>🎨 Frontend Development</b></summary>
   <br />
   <p align="left">
+    <a href="https://html.spec.whatwg.org/"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
     <a href="https://www.w3.org/Style/CSS/"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" /></a>
     <a href="https://react.dev/"><img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
     <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
     <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
     <a href="https://gsap.com/"><img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" /></a>
-    <a href="https://html.spec.whatwg.org/"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
   </p>
 </details>
 
@@ -205,13 +205,22 @@ Autonomous application security assessment and remediation platform covering sou
 
 ## 🏆 Hackathons &amp; Achievements
 
-A timeline of key hackathon placements, competitions, and participant milestones:
+A showcase of hackathon wins, placements, competitions, and participant milestones:
 
-* 🥇 **1st Place** | **Quick Think Challenge** – NIT Warangal
+### 🥇 Highlights &amp; Prize Winners
+
+* 🥇 **1st Place** | **CIT Rankathon** — **ResQLink** &nbsp; ![1st Place](https://img.shields.io/badge/1st_Place-FFD700?style=flat-square&labelColor=0d0e15)
+  * *Disaster management and emergency communication system.*
+* 🥇 **1st Place** | **Quick Think Challenge** – NIT Warangal &nbsp; ![1st Place](https://img.shields.io/badge/1st_Place-FFD700?style=flat-square&labelColor=0d0e15)
   * *2-hour design thinking &amp; solution building challenge.*
   * 👥 **Team Name:** `nexus 1`
+* 🥈 **2nd Place** | **FusionX Hackathon** — **Connect and Prep** &nbsp; ![2nd Place](https://img.shields.io/badge/2nd_Place-C0C0C0?style=flat-square&labelColor=0d0e15)
+  * *Hackathon project: Connect and Prep.*
+
+### 🏅 Finalists &amp; Participation
+
 * 🏅 **4th Place** | **Hack the Hackers** – GSSS Institute of Engineering &amp; Technology
-  * *24-hour cybersecurity hackathon for women.*
+  * *24-hour cybersecurity hackathon*
   * 👥 **Team Name:** `team triad`
 * 🎖️ **Top 10** | **Hackspirit 6.0** – PES Mandya
   * *24-hour development hackathon.*
