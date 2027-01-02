@@ -1,28 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160" fill="none">
+  <defs>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5a189a" />
+      <stop offset="50%" stop-color="#bb86fc" />
+      <stop offset="100%" stop-color="#5a189a" />
+    </linearGradient>
+    <filter id="soft-glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="line-glow" x="-5%" y="-300%" width="110%" height="700%">
+      <feGaussianBlur stdDeviation="2" />
+    </filter>
+  </defs>
+
   <style>
-    .banner-title { font-family: 'Courier New', Courier, monospace; font-weight: 700; font-size: 38px; fill: #bb86fc; text-anchor: middle; letter-spacing: 6px; }
-    .banner-sub { font-family: 'Courier New', Courier, monospace; font-weight: 600; font-size: 11px; fill: #e1e1e8; text-anchor: middle; letter-spacing: 4px; }
-    .line { stroke: #bb86fc; stroke-width: 2; }
-    .glow-line { stroke: #9d4edd; stroke-width: 4; filter: blur(2px); }
+    .letter {
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: 700;
+      font-size: 40px;
+      fill: #bb86fc;
+      text-anchor: middle;
+    }
+    .banner-sub {
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: 600;
+      font-size: 11px;
+      fill: #e1e1e8;
+      text-anchor: middle;
+      letter-spacing: 3.2px;
+    }
   </style>
 
-  <!-- Background -->
-  <rect width="800" height="150" rx="8" fill="#0d0e15" stroke="#1d2036" stroke-width="1.5" />
+  <!-- Background Card -->
+  <rect width="800" height="160" rx="8" fill="#0d0e15" stroke="#1d2036" stroke-width="1.5" />
 
-  <!-- Top and Bottom Neon Border Lines -->
-  <line x1="40" y1="25" x2="760" y2="25" class="glow-line" />
-  <line x1="40" y1="25" x2="760" y2="25" class="line" />
-  
-  <line x1="40" y1="125" x2="760" y2="125" class="glow-line" />
-  <line x1="40" y1="125" x2="760" y2="125" class="line" />
+  <!-- Top and Bottom Neon Border Lines (static final state visible; draw in from center when animated) -->
+  <line x1="40" y1="26" x2="760" y2="26" stroke="#9d4edd" stroke-width="4" filter="url(#line-glow)" opacity="0.7">
+    <animate attributeName="x1" values="400;40;40" keyTimes="0;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+    <animate attributeName="x2" values="400;760;760" keyTimes="0;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+  </line>
+  <line x1="40" y1="26" x2="760" y2="26" stroke="url(#accent-grad)" stroke-width="2">
+    <animate attributeName="x1" values="400;40;40" keyTimes="0;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+    <animate attributeName="x2" values="400;760;760" keyTimes="0;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+  </line>
 
-  <!-- Dots at Corners -->
-  <circle cx="40" cy="25" r="2.5" fill="#ffffff" />
-  <circle cx="760" cy="25" r="2.5" fill="#ffffff" />
-  <circle cx="40" cy="125" r="2.5" fill="#ffffff" />
-  <circle cx="760" cy="125" r="2.5" fill="#ffffff" />
+  <line x1="40" y1="134" x2="760" y2="134" stroke="#9d4edd" stroke-width="4" filter="url(#line-glow)" opacity="0.7">
+    <animate attributeName="x1" values="400;40;40" keyTimes="0;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+    <animate attributeName="x2" values="400;760;760" keyTimes="0;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+  </line>
+  <line x1="40" y1="134" x2="760" y2="134" stroke="url(#accent-grad)" stroke-width="2">
+    <animate attributeName="x1" values="400;40;40" keyTimes="0;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+    <animate attributeName="x2" values="400;760;760" keyTimes="0;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1;0 0 1 1" />
+  </line>
 
-  <!-- Title & Subtitle -->
-  <text x="400" y="75" class="banner-title">ANANYA Y K</text>
-  <text x="400" y="105" class="banner-sub">DEVELOPER • CODER • CYBERSECURITY ENTHUSIAST</text>
+  <!-- Corner Dots (static fallback opacity="0.95") -->
+  <circle cx="40" cy="26" r="2.5" fill="#ffffff" opacity="0.95">
+    <animate attributeName="opacity" values="0;0;0.95;0.95" keyTimes="0;0.38;0.55;1" begin="0s" dur="1.8s" fill="freeze" />
+  </circle>
+  <circle cx="760" cy="26" r="2.5" fill="#ffffff" opacity="0.95">
+    <animate attributeName="opacity" values="0;0;0.95;0.95" keyTimes="0;0.38;0.55;1" begin="0s" dur="1.8s" fill="freeze" />
+  </circle>
+  <circle cx="40" cy="134" r="2.5" fill="#ffffff" opacity="0.95">
+    <animate attributeName="opacity" values="0;0;0.95;0.95" keyTimes="0;0.38;0.55;1" begin="0s" dur="1.8s" fill="freeze" />
+  </circle>
+  <circle cx="760" cy="134" r="2.5" fill="#ffffff" opacity="0.95">
+    <animate attributeName="opacity" values="0;0;0.95;0.95" keyTimes="0;0.38;0.55;1" begin="0s" dur="1.8s" fill="freeze" />
+  </circle>
+
+  <!-- Letter-by-letter Animated Title: ANANYA Y K (static fallback: fully visible at y=79, opacity=1) -->
+  <g filter="url(#soft-glow)">
+    <text x="248" y="79" class="letter" opacity="1">A
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.06;0.28;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="y" values="88;88;79;79" keyTimes="0;0.06;0.28;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+    </text>
+    <text x="288" y="79" class="letter" opacity="1">N
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.13;0.35;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="y" values="88;88;79;79" keyTimes="0;0.13;0.35;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+    </text>
+    <text x="328" y="79" class="letter" opacity="1">A
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.20;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="y" values="88;88;79;79" keyTimes="0;0.20;0.42;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+    </text>
+    <text x="368" y="79" class="letter" opacity="1">N
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.27;0.49;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="y" values="88;88;79;79" keyTimes="0;0.27;0.49;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+    </text>
+    <text x="408" y="79" class="letter" opacity="1">Y
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.34;0.56;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="y" values="88;88;79;79" keyTimes="0;0.34;0.56;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+    </text>
+    <text x="448" y="79" class="letter" opacity="1">A
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.41;0.63;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="y" values="88;88;79;79" keyTimes="0;0.41;0.63;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+    </text>
+    <text x="500" y="79" class="letter" opacity="1">Y
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.50;0.72;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="y" values="88;88;79;79" keyTimes="0;0.50;0.72;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+    </text>
+    <text x="552" y="79" class="letter" opacity="1">K
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.57;0.79;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+      <animate attributeName="y" values="88;88;79;79" keyTimes="0;0.57;0.79;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1" />
+    </text>
+  </g>
+
+  <!-- Subtitle Tagline (static fallback: fully visible at y=112, opacity=1) -->
+  <text x="400" y="112" class="banner-sub" opacity="1">DEVELOPER | CODER | AI/ML | DEVOPS ENTHUSIAST
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.68;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1" />
+    <animate attributeName="y" values="120;120;112" keyTimes="0;0.68;1" begin="0s" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1" />
+  </text>
 </svg>

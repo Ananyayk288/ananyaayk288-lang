@@ -4,20 +4,21 @@
 </p>
 
 ```shell
-> System.active
-⚡ Full-Stack | Cybersecurity | Web-Design
+> System.activist
+⚡ Full-Stack | Cybersecurity
 ```
 
 <p align="center">
-  <a href="http://www.linkedin.com/in/ananya-y-k"><img src="https://img.shields.io/badge/LINKEDIN-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ananyaayk288@gmail.com"><img src="https://img.shields.io/badge/GMAIL-9D4EDD?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/ananyaayk288-lang"><img src="https://img.shields.io/badge/GITHUB-5A189A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.hackerrank.com/profile/ananyaayk288"><img src="https://img.shields.io/badge/HACKERRANK-3C096C?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+  <a href="https://www.linkedin.com/in/ananya-y-k"><img src="assets/badge-linkedin.svg" alt="LinkedIn" height="28" /></a>
+  <a href="mailto:ananyaayk288@gmail.com"><img src="https://img.shields.io/badge/GMAIL-9D4EDD?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="28" /></a>
+  <a href="https://github.com/Ananyayk288"><img src="https://img.shields.io/badge/GITHUB-5A189A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="28" /></a>
 </p>
 
 ---
 
 ## 👤 About Me
+
+### Full Stack Developer | AI/ML and DevOps Enthusiast
 
 <p align="center">
   <img src="assets/about.svg" alt="About Me" width="100%" />
