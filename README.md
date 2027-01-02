@@ -5,7 +5,7 @@
 
 ```shell
 > System.activist
-⚡ Full-Stack | Cybersecurity
+⚡ Full-Stack
 ```
 
 <p align="center">

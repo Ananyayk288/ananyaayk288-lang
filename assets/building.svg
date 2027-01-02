@@ -106,11 +106,6 @@
       <rect width="85" height="26" rx="13" fill="#9d4edd" fill-opacity="0.1" stroke="#9d4edd" stroke-width="1" />
       <text x="42" y="17" class="footer-pill-text">Node.js</text>
     </g>
-    <!-- Cyber Security Pill -->
-    <g transform="translate(365, 0)">
-      <rect width="135" height="26" rx="13" fill="#ff007f" fill-opacity="0.1" stroke="#ff007f" stroke-width="1" />
-      <text x="67" y="17" class="footer-pill-text">Cybersecurity</text>
-    </g>
   </g>
 
   <!-- Gradients -->
