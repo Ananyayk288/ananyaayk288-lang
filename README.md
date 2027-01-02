@@ -234,12 +234,13 @@ A showcase of hackathon wins, placements, competitions, and participant mileston
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ananyaayk288-lang&show_icons=true&theme=dark&hide_border=true&title_color=BB86FC&text_color=E0E1DD&icon_color=BB86FC&bg_color=0d0e15" alt="Ananya's GitHub Stats" height="190" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananyaayk288-lang&theme=dark&hide_border=true&background=0d0e15&ring=BB86FC&fire=9D4EDD&currStreakNum=E0E1DD&sideNums=E0E1DD&sideLabels=E0E1DD&currStreakLabel=9D4EDD&stroke=BB86FC" alt="Ananya's Streak Stats" height="190" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Ananyayk288&show_icons=true&hide_border=true&bg_color=0d0e15&title_color=BB86FC&icon_color=9D4EDD&text_color=E0E1DD&ring_color=BB86FC&rank_icon=github" alt="Ananya's GitHub Stats" height="185" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Ananyayk288&layout=compact&langs_count=6&hide_border=true&bg_color=0d0e15&title_color=BB86FC&text_color=E0E1DD&card_width=340" alt="Ananya's Top Languages" height="185" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananyaayk288-lang&layout=compact&theme=dark&hide_border=true&title_color=BB86FC&text_color=E0E1DD&bg_color=0d0e15" alt="Ananya's Top Languages" height="190" />
+  <img src="https://streak-stats.demolab.com/?user=Ananyayk288&theme=dark&hide_border=true&background=0d0e15&ring=BB86FC&fire=9D4EDD&currStreakNum=E0E1DD&sideNums=E0E1DD&sideLabels=E0E1DD&currStreakLabel=9D4EDD&stroke=BB86FC&dates=B8B8C8" alt="Ananya's Streak Stats" height="185" />
 </p>
 
 ---
@@ -248,8 +249,8 @@ A showcase of hackathon wins, placements, competitions, and participant mileston
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ananyaayk288-lang/ananyaayk288-lang/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ananyaayk288-lang/ananyaayk288-lang/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ananyaayk288-lang/ananyaayk288-lang/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ananyayk288/ananyaayk288-lang/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ananyayk288/ananyaayk288-lang/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Ananyayk288/ananyaayk288-lang/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
