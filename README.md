@@ -122,21 +122,25 @@ Autonomous application security assessment and remediation platform covering sou
 ## 🛠️ Tech Stack & Skills
 
 <details open>
-  <summary><b>🧬 Languages</b></summary>
+  <summary><b>💻 Programming Languages</b></summary>
   <br />
   <p align="left">
     <a href="https://www.python.org/"><img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
     <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
-    <a href="https://en.wikipedia.org/wiki/C%2B%2B"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /></a>
-    <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white" alt="C" /></a>
+    <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+    <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" /></a>
   </p>
 </details>
 
 <details open>
-  <summary><b>🖥️ Frontend &amp; UI</b></summary>
+  <summary><b>🎨 Frontend Development</b></summary>
   <br />
   <p align="left">
+    <a href="https://www.w3.org/Style/CSS/"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" /></a>
     <a href="https://react.dev/"><img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
+    <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
+    <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
+    <a href="https://gsap.com/"><img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" /></a>
     <a href="https://html.spec.whatwg.org/"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
   </p>
 </details>
@@ -145,7 +149,8 @@ Autonomous application security assessment and remediation platform covering sou
   <summary><b>⚙️ Backend &amp; APIs</b></summary>
   <br />
   <p align="left">
-    <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
+    <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
+    <a href="https://www.sqlalchemy.org/"><img src="https://img.shields.io/badge/SQLALCHEMY-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" /></a>
   </p>
 </details>
 
@@ -159,12 +164,40 @@ Autonomous application security assessment and remediation platform covering sou
 </details>
 
 <details open>
-  <summary><b>🎨 Design • Creative</b></summary>
+  <summary><b>📱 Mobile Development</b></summary>
   <br />
   <p align="left">
-    <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /></a>
-    <a href="https://www.canva.com/"><img src="https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" /></a>
-    <a href="https://notebooklm.google/"><img src="https://img.shields.io/badge/NotebookLM-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="NotebookLM" /></a>
+    <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
+    <a href="https://dart.dev/"><img src="https://img.shields.io/badge/DART-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /></a>
+  </p>
+</details>
+
+<details open>
+  <summary><b>🤖 AI/ML &amp; Data Science</b></summary>
+  <br />
+  <p align="left">
+    <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" /></a>
+    <a href="https://scipy.org/"><img src="https://img.shields.io/badge/SCIPY-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" /></a>
+    <a href="https://streamlit.io/"><img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" /></a>
+    <a href="https://plotly.com/"><img src="https://img.shields.io/badge/PLOTLY-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" /></a>
+  </p>
+</details>
+
+<details open>
+  <summary><b>🔌 Hardware &amp; Embedded Systems</b></summary>
+  <br />
+  <p align="left">
+    <a href="https://www.espressif.com/en/products/socs/esp32"><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" /></a>
+  </p>
+</details>
+
+<details open>
+  <summary><b>🛠️ Development Tools</b></summary>
+  <br />
+  <p align="left">
+    <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://github.com/"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
   </p>
 </details>
 
